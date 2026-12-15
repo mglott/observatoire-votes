@@ -1,1323 +1,462 @@
 {
-  "generated_at": "2026-12-07T20:42:37+00:00",
+  "generated_at": "2026-12-15T03:30:40+00:00",
   "lookback_days": 10,
-  "count": 188,
+  "count": 65,
   "scrutins": [
+    {
+      "scrutin": 10427,
+      "date": "2026-12-14",
+      "titre_officiel": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10427"
+    },
+    {
+      "scrutin": 10426,
+      "date": "2026-12-14",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10426"
+    },
+    {
+      "scrutin": 10425,
+      "date": "2026-12-14",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425"
+    },
+    {
+      "scrutin": 10424,
+      "date": "2026-12-14",
+      "titre_officiel": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10424"
+    },
+    {
+      "scrutin": 10423,
+      "date": "2026-12-14",
+      "titre_officiel": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10423"
+    },
+    {
+      "scrutin": 10422,
+      "date": "2026-12-14",
+      "titre_officiel": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10422"
+    },
+    {
+      "scrutin": 10421,
+      "date": "2026-12-14",
+      "titre_officiel": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10421"
+    },
+    {
+      "scrutin": 10420,
+      "date": "2026-12-11",
+      "titre_officiel": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10420"
+    },
+    {
+      "scrutin": 10419,
+      "date": "2026-12-11",
+      "titre_officiel": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10419"
+    },
+    {
+      "scrutin": 10418,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10418"
+    },
+    {
+      "scrutin": 10417,
+      "date": "2026-12-10",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10417"
+    },
+    {
+      "scrutin": 10416,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 19 de Mme Erodi après l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10416"
+    },
+    {
+      "scrutin": 10415,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 17 de M. Tivoli à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10415"
+    },
+    {
+      "scrutin": 10414,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 18 de Mme Erodi à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10414"
+    },
+    {
+      "scrutin": 10413,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 13 de M. Tivoli à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10413"
+    },
+    {
+      "scrutin": 10412,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 20 de M. Tivoli à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10412"
+    },
+    {
+      "scrutin": 10411,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 16 de Mme Erodi à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10411"
+    },
+    {
+      "scrutin": 10410,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 15 de Mme Erodi après l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10410"
+    },
+    {
+      "scrutin": 10409,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 7 de M. Tivoli à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10409"
+    },
+    {
+      "scrutin": 10408,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 9 de M. Tivoli à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10408"
+    },
+    {
+      "scrutin": 10407,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 12 de Mme Erodi à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10407"
+    },
+    {
+      "scrutin": 10406,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10406"
+    },
+    {
+      "scrutin": 10405,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 10 de Mme Erodi à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10405"
+    },
+    {
+      "scrutin": 10404,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 14 de Mme Erodi à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10404"
+    },
+    {
+      "scrutin": 10403,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 8 de Mme Erodi à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10403"
+    },
+    {
+      "scrutin": 10402,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 4 de M. Tivoli à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10402"
+    },
+    {
+      "scrutin": 10401,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 8 de M. Aurélien Taché et l'amendement identique suivant de suppression de l'article premier de la proposition de loi visant à améliorer l'efficacité de l'État au niveau local (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10401"
+    },
+    {
+      "scrutin": 10400,
+      "date": "2026-12-10",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10400"
+    },
+    {
+      "scrutin": 10399,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10399"
+    },
+    {
+      "scrutin": 10398,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 16 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10398"
+    },
+    {
+      "scrutin": 10397,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 11 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10397"
+    },
+    {
+      "scrutin": 10396,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 10 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10396"
+    },
+    {
+      "scrutin": 10395,
+      "date": "2026-12-10",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10395"
+    },
+    {
+      "scrutin": 10394,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 8 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10394"
+    },
+    {
+      "scrutin": 10393,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 7 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10393"
+    },
+    {
+      "scrutin": 10392,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 6 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10392"
+    },
+    {
+      "scrutin": 10391,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 5 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10391"
+    },
+    {
+      "scrutin": 10390,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 4 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10390"
+    },
+    {
+      "scrutin": 10389,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 3 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10389"
+    },
+    {
+      "scrutin": 10388,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article 2 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10388"
+    },
+    {
+      "scrutin": 10387,
+      "date": "2026-12-10",
+      "titre_officiel": "l'article premier de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10387"
+    },
+    {
+      "scrutin": 10386,
+      "date": "2026-12-10",
+      "titre_officiel": "l'amendement n° 1 de Mme Legrain et l'amendement identique suivant à l'article premier de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10386"
+    },
+    {
+      "scrutin": 10385,
+      "date": "2026-12-10",
+      "titre_officiel": "l'ensemble de la proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10385"
+    },
+    {
+      "scrutin": 10384,
+      "date": "2026-12-09",
+      "titre_officiel": "l'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10384"
+    },
+    {
+      "scrutin": 10383,
+      "date": "2026-12-09",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383"
+    },
+    {
+      "scrutin": 10382,
+      "date": "2026-12-09",
+      "titre_officiel": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382"
+    },
+    {
+      "scrutin": 10381,
+      "date": "2026-12-07",
+      "titre_officiel": "l'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10381"
+    },
+    {
+      "scrutin": 10380,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 12 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10380"
+    },
+    {
+      "scrutin": 10379,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 11 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10379"
+    },
+    {
+      "scrutin": 10378,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 11 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10378"
+    },
+    {
+      "scrutin": 10377,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 10 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10377"
+    },
+    {
+      "scrutin": 10376,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 9 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10376"
+    },
+    {
+      "scrutin": 10375,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 8 ter de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10375"
+    },
+    {
+      "scrutin": 10374,
+      "date": "2026-12-07",
+      "titre_officiel": "l'amendement n° 29 du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10374"
+    },
+    {
+      "scrutin": 10373,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 8 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10373"
+    },
+    {
+      "scrutin": 10372,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10372"
+    },
+    {
+      "scrutin": 10371,
+      "date": "2026-12-07",
+      "titre_officiel": "l'amendement n° 23 de Mme Blanc à l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10371"
+    },
+    {
+      "scrutin": 10370,
+      "date": "2026-12-07",
+      "titre_officiel": "l'amendement n° 1 de Mme Blanc et l'amendement identique suivant de rétablissement de l'article 6 (supprimé) de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10370"
+    },
+    {
+      "scrutin": 10369,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 5 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10369"
+    },
+    {
+      "scrutin": 10368,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10368"
+    },
+    {
+      "scrutin": 10367,
+      "date": "2026-12-07",
+      "titre_officiel": "l'amendement n° 22 de Mme Blanc à l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "L'Assemblée nationale n'a pas adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10367"
+    },
+    {
+      "scrutin": 10366,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 3 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10366"
+    },
+    {
+      "scrutin": 10365,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article 2 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10365"
+    },
+    {
+      "scrutin": 10364,
+      "date": "2026-12-07",
+      "titre_officiel": "l'article premier de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+      "resultat": "l'Assemblée nationale a adopté",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10364"
+    },
     {
       "scrutin": 10363,
       "date": "2026-12-07",
       "titre_officiel": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
       "resultat": "l'Assemblée nationale a adopté",
       "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363"
-    },
-    {
-      "scrutin": 10362,
-      "date": "2026-12-04",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10362"
-    },
-    {
-      "scrutin": 10361,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article 3 ter de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10361"
-    },
-    {
-      "scrutin": 10360,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article 3 bis A de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10360"
-    },
-    {
-      "scrutin": 10359,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10359"
-    },
-    {
-      "scrutin": 10358,
-      "date": "2026-12-04",
-      "titre_officiel": "l'amendement n° 2 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10358"
-    },
-    {
-      "scrutin": 10357,
-      "date": "2026-12-04",
-      "titre_officiel": "l'amendement n° 14 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10357"
-    },
-    {
-      "scrutin": 10356,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article 2 bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10356"
-    },
-    {
-      "scrutin": 10355,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article 2 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10355"
-    },
-    {
-      "scrutin": 10354,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article premier bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10354"
-    },
-    {
-      "scrutin": 10353,
-      "date": "2026-12-04",
-      "titre_officiel": "l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10353"
-    },
-    {
-      "scrutin": 10352,
-      "date": "2026-12-04",
-      "titre_officiel": "l'amendement n° 7 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10352"
-    },
-    {
-      "scrutin": 10351,
-      "date": "2026-12-04",
-      "titre_officiel": "l'amendement n° 9 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10351"
-    },
-    {
-      "scrutin": 10350,
-      "date": "2026-12-04",
-      "titre_officiel": "l'amendement n° 5 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10350"
-    },
-    {
-      "scrutin": 10349,
-      "date": "2026-12-04",
-      "titre_officiel": "l'ensemble de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10349"
-    },
-    {
-      "scrutin": 10348,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 72 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10348"
-    },
-    {
-      "scrutin": 10347,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 70 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10347"
-    },
-    {
-      "scrutin": 10346,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 71 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10346"
-    },
-    {
-      "scrutin": 10345,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 15 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10345"
-    },
-    {
-      "scrutin": 10344,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 68 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10344"
-    },
-    {
-      "scrutin": 10343,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 67 de Mme Florence Goulet et l'amendement identique suivant à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10343"
-    },
-    {
-      "scrutin": 10342,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 66 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10342"
-    },
-    {
-      "scrutin": 10341,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 4 de M. Humbert à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10341"
-    },
-    {
-      "scrutin": 10340,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 3 de M. Humbert à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10340"
-    },
-    {
-      "scrutin": 10339,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 64 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10339"
-    },
-    {
-      "scrutin": 10338,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 65 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10338"
-    },
-    {
-      "scrutin": 10337,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 14 de Mme Panonacle et l'amendement identique suivant à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10337"
-    },
-    {
-      "scrutin": 10336,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 61 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10336"
-    },
-    {
-      "scrutin": 10335,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 60 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10335"
-    },
-    {
-      "scrutin": 10334,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10334"
-    },
-    {
-      "scrutin": 10333,
-      "date": "2026-12-03",
-      "titre_officiel": "le sous-amendement n° 200 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10333"
-    },
-    {
-      "scrutin": 10332,
-      "date": "2026-12-03",
-      "titre_officiel": "le sous-amendement n° 196 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10332"
-    },
-    {
-      "scrutin": 10331,
-      "date": "2026-12-03",
-      "titre_officiel": "le sous-amendement n° 198 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10331"
-    },
-    {
-      "scrutin": 10330,
-      "date": "2026-12-03",
-      "titre_officiel": "le sous-amendement n° 197 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10330"
-    },
-    {
-      "scrutin": 10329,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 2 (rect.) de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10329"
-    },
-    {
-      "scrutin": 10328,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 101 de Mme Mette à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10328"
-    },
-    {
-      "scrutin": 10327,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 1 de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10327"
-    },
-    {
-      "scrutin": 10326,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 13 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10326"
-    },
-    {
-      "scrutin": 10325,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 52 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10325"
-    },
-    {
-      "scrutin": 10324,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 50 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10324"
-    },
-    {
-      "scrutin": 10323,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 51 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10323"
-    },
-    {
-      "scrutin": 10322,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 33 de M. Tonussi à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10322"
-    },
-    {
-      "scrutin": 10321,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 49 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10321"
-    },
-    {
-      "scrutin": 10320,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 48 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10320"
-    },
-    {
-      "scrutin": 10319,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 46 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10319"
-    },
-    {
-      "scrutin": 10318,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 45 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10318"
-    },
-    {
-      "scrutin": 10317,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 43 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10317"
-    },
-    {
-      "scrutin": 10316,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 7 de Mme Corneloup et les amendements identiques suivants de suppression de l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10316"
-    },
-    {
-      "scrutin": 10315,
-      "date": "2026-12-03",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10315"
-    },
-    {
-      "scrutin": 10314,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 37 de M. Michoux au titre de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10314"
-    },
-    {
-      "scrutin": 10313,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 24 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10313"
-    },
-    {
-      "scrutin": 10312,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 23 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10312"
-    },
-    {
-      "scrutin": 10311,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 22 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10311"
-    },
-    {
-      "scrutin": 10310,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 21 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10310"
-    },
-    {
-      "scrutin": 10309,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 20 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10309"
-    },
-    {
-      "scrutin": 10308,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 13 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10308"
-    },
-    {
-      "scrutin": 10307,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 44 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10307"
-    },
-    {
-      "scrutin": 10306,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 45 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10306"
-    },
-    {
-      "scrutin": 10305,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 41 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10305"
-    },
-    {
-      "scrutin": 10304,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 42 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10304"
-    },
-    {
-      "scrutin": 10303,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 43 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10303"
-    },
-    {
-      "scrutin": 10302,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 12 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10302"
-    },
-    {
-      "scrutin": 10301,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 6 de M. Jordan et l'amendement identique suivant à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10301"
-    },
-    {
-      "scrutin": 10300,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 14 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10300"
-    },
-    {
-      "scrutin": 10299,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 63 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10299"
-    },
-    {
-      "scrutin": 10298,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 58 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10298"
-    },
-    {
-      "scrutin": 10297,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 60 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10297"
-    },
-    {
-      "scrutin": 10296,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 19 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10296"
-    },
-    {
-      "scrutin": 10295,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 40 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10295"
-    },
-    {
-      "scrutin": 10294,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 15 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10294"
-    },
-    {
-      "scrutin": 10293,
-      "date": "2026-12-03",
-      "titre_officiel": "le sous-amendement n° 75 de M. de Lépinau à l'amendement n° 7 de M. Tavernier à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10293"
-    },
-    {
-      "scrutin": 10292,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 4 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10292"
-    },
-    {
-      "scrutin": 10291,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 3 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10291"
-    },
-    {
-      "scrutin": 10290,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 2 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10290"
-    },
-    {
-      "scrutin": 10289,
-      "date": "2026-12-03",
-      "titre_officiel": "l'amendement n° 25 de M. Tavernier à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10289"
-    },
-    {
-      "scrutin": 10288,
-      "date": "2026-12-03",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10288"
-    },
-    {
-      "scrutin": 10287,
-      "date": "2026-12-03",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10287"
-    },
-    {
-      "scrutin": 10286,
-      "date": "2026-12-03",
-      "titre_officiel": "la proposition de résolution visant à faire reconnaître l'origine professionnelle du cancer du sein (article 34-1 de la Constitution).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10286"
-    },
-    {
-      "scrutin": 10285,
-      "date": "2026-12-02",
-      "titre_officiel": "l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10285"
-    },
-    {
-      "scrutin": 10284,
-      "date": "2026-12-02",
-      "titre_officiel": "l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10284"
-    },
-    {
-      "scrutin": 10283,
-      "date": "2026-12-02",
-      "titre_officiel": "l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10283"
-    },
-    {
-      "scrutin": 10282,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10282"
-    },
-    {
-      "scrutin": 10281,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10281"
-    },
-    {
-      "scrutin": 10280,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10280"
-    },
-    {
-      "scrutin": 10279,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10279"
-    },
-    {
-      "scrutin": 10278,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10278"
-    },
-    {
-      "scrutin": 10277,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10277"
-    },
-    {
-      "scrutin": 10276,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10276"
-    },
-    {
-      "scrutin": 10275,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10275"
-    },
-    {
-      "scrutin": 10274,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10274"
-    },
-    {
-      "scrutin": 10273,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10273"
-    },
-    {
-      "scrutin": 10272,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10272"
-    },
-    {
-      "scrutin": 10271,
-      "date": "2026-12-02",
-      "titre_officiel": "l'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10271"
-    },
-    {
-      "scrutin": 10270,
-      "date": "2026-12-02",
-      "titre_officiel": "l'article 3 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10270"
-    },
-    {
-      "scrutin": 10269,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 32 de M. Gernigon après l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10269"
-    },
-    {
-      "scrutin": 10268,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 8 de M. Frappé après l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10268"
-    },
-    {
-      "scrutin": 10267,
-      "date": "2026-12-02",
-      "titre_officiel": "l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10267"
-    },
-    {
-      "scrutin": 10266,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 23 de M. Gernigon à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10266"
-    },
-    {
-      "scrutin": 10265,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 3 de M. Pilato à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10265"
-    },
-    {
-      "scrutin": 10264,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 6 (rect.) de M. Frappé à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10264"
-    },
-    {
-      "scrutin": 10263,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 9 de M. Frappé à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10263"
-    },
-    {
-      "scrutin": 10262,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 7 de M. Frappé à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10262"
-    },
-    {
-      "scrutin": 10261,
-      "date": "2026-12-02",
-      "titre_officiel": "l'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10261"
-    },
-    {
-      "scrutin": 10260,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 29 de M. Labaronne à l'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10260"
-    },
-    {
-      "scrutin": 10259,
-      "date": "2026-12-02",
-      "titre_officiel": "l'amendement n° 1 de M. Pilato de suppression de l'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10259"
-    },
-    {
-      "scrutin": 10258,
-      "date": "2026-12-01",
-      "titre_officiel": "l'ensemble de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10258"
-    },
-    {
-      "scrutin": 10257,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 41 (rect.) de M. Blairy au titre de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10257"
-    },
-    {
-      "scrutin": 10256,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 58 de M. Caron après l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10256"
-    },
-    {
-      "scrutin": 10255,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 56 de M. Saint-Martin après l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10255"
-    },
-    {
-      "scrutin": 10254,
-      "date": "2026-12-01",
-      "titre_officiel": "l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10254"
-    },
-    {
-      "scrutin": 10253,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 28 de M. Courbon à l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10253"
-    },
-    {
-      "scrutin": 10252,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 25 de M. Courbon à l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10252"
-    },
-    {
-      "scrutin": 10251,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 46 de M. Courbon après l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10251"
-    },
-    {
-      "scrutin": 10250,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 7 de M. Lam après l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10250"
-    },
-    {
-      "scrutin": 10249,
-      "date": "2026-12-01",
-      "titre_officiel": "l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10249"
-    },
-    {
-      "scrutin": 10248,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 60 de M. Saint-Martin à l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10248"
-    },
-    {
-      "scrutin": 10247,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 44 de M. Pauget et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10247"
-    },
-    {
-      "scrutin": 10246,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 9 de M. Lam et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10246"
-    },
-    {
-      "scrutin": 10245,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 43 de M. Pauget et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10245"
-    },
-    {
-      "scrutin": 10244,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10244"
-    },
-    {
-      "scrutin": 10243,
-      "date": "2026-12-01",
-      "titre_officiel": "le sous-amendement n° 74 de M. Boucard à l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10243"
-    },
-    {
-      "scrutin": 10242,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10242"
-    },
-    {
-      "scrutin": 10241,
-      "date": "2026-12-01",
-      "titre_officiel": "le sous-amendement n° 83 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10241"
-    },
-    {
-      "scrutin": 10240,
-      "date": "2026-12-01",
-      "titre_officiel": "le sous-amendement n° 81 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10240"
-    },
-    {
-      "scrutin": 10239,
-      "date": "2026-12-01",
-      "titre_officiel": "le sous-amendement n° 82 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10239"
-    },
-    {
-      "scrutin": 10238,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 21 de Mme Blin à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10238"
-    },
-    {
-      "scrutin": 10237,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 67 (rect.) de M. Courbon à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10237"
-    },
-    {
-      "scrutin": 10236,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 66 (rect.) de M. Courbon à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10236"
-    },
-    {
-      "scrutin": 10235,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 1 (rect.) de M. Fait et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10235"
-    },
-    {
-      "scrutin": 10234,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 53 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10234"
-    },
-    {
-      "scrutin": 10233,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 65 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10233"
-    },
-    {
-      "scrutin": 10232,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 59 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10232"
-    },
-    {
-      "scrutin": 10231,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 37 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10231"
-    },
-    {
-      "scrutin": 10230,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 38 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10230"
-    },
-    {
-      "scrutin": 10229,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 39 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10229"
-    },
-    {
-      "scrutin": 10228,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 36 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10228"
-    },
-    {
-      "scrutin": 10227,
-      "date": "2026-12-01",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10227"
-    },
-    {
-      "scrutin": 10226,
-      "date": "2026-12-01",
-      "titre_officiel": "l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10226"
-    },
-    {
-      "scrutin": 10225,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 2 du Gouvernement à l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10225"
-    },
-    {
-      "scrutin": 10224,
-      "date": "2026-12-01",
-      "titre_officiel": "l'article 3 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10224"
-    },
-    {
-      "scrutin": 10223,
-      "date": "2026-12-01",
-      "titre_officiel": "l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10223"
-    },
-    {
-      "scrutin": 10222,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 1 de M. Bloch à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10222"
-    },
-    {
-      "scrutin": 10221,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 6 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10221"
-    },
-    {
-      "scrutin": 10220,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 7 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10220"
-    },
-    {
-      "scrutin": 10219,
-      "date": "2026-12-01",
-      "titre_officiel": "l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10219"
-    },
-    {
-      "scrutin": 10218,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 5 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10218"
-    },
-    {
-      "scrutin": 10217,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 3 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10217"
-    },
-    {
-      "scrutin": 10216,
-      "date": "2026-12-01",
-      "titre_officiel": "l'amendement n° 4 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10216"
-    },
-    {
-      "scrutin": 10215,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 17 de Mme Levavasseur à l'article 2 de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10215"
-    },
-    {
-      "scrutin": 10214,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 4 de Mme Karamanli à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10214"
-    },
-    {
-      "scrutin": 10213,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 3 de Mme Karamanli à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10213"
-    },
-    {
-      "scrutin": 10212,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 26 de Mme Levavasseur à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10212"
-    },
-    {
-      "scrutin": 10211,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 2 de Mme Karamanli à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10211"
-    },
-    {
-      "scrutin": 10210,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 15 de Mme Levavasseur à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10210"
-    },
-    {
-      "scrutin": 10209,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 10 de M. Clouet à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10209"
-    },
-    {
-      "scrutin": 10208,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 7 de Mme Legrain et l'amendement identique suivant à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10208"
-    },
-    {
-      "scrutin": 10207,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 1 de Mme Karamanli et les amendements identiques suivants à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10207"
-    },
-    {
-      "scrutin": 10206,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 27 de M. Masséglia à l'article premier de la proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10206"
-    },
-    {
-      "scrutin": 10205,
-      "date": "2026-11-30",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10205"
-    },
-    {
-      "scrutin": 10204,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 22 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10204"
-    },
-    {
-      "scrutin": 10203,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 21 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10203"
-    },
-    {
-      "scrutin": 10202,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 11 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10202"
-    },
-    {
-      "scrutin": 10201,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 10 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10201"
-    },
-    {
-      "scrutin": 10200,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 17 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10200"
-    },
-    {
-      "scrutin": 10199,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 26 de M. Caron et l'amendement identique suivant à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10199"
-    },
-    {
-      "scrutin": 10198,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 16 de M. Dufosset après l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10198"
-    },
-    {
-      "scrutin": 10197,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 45 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle national (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10197"
-    },
-    {
-      "scrutin": 10196,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 9 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10196"
-    },
-    {
-      "scrutin": 10195,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 15 de Mme Soudais à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10195"
-    },
-    {
-      "scrutin": 10194,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 7 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10194"
-    },
-    {
-      "scrutin": 10193,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 42 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10193"
-    },
-    {
-      "scrutin": 10192,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 46 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10192"
-    },
-    {
-      "scrutin": 10191,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10191"
-    },
-    {
-      "scrutin": 10190,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10190"
-    },
-    {
-      "scrutin": 10189,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10189"
-    },
-    {
-      "scrutin": 10188,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10188"
-    },
-    {
-      "scrutin": 10187,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10187"
-    },
-    {
-      "scrutin": 10186,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10186"
-    },
-    {
-      "scrutin": 10185,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10185"
-    },
-    {
-      "scrutin": 10184,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10184"
-    },
-    {
-      "scrutin": 10183,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10183"
-    },
-    {
-      "scrutin": 10182,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10182"
-    },
-    {
-      "scrutin": 10181,
-      "date": "2026-11-30",
-      "titre_officiel": "l'ensemble de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10181"
-    },
-    {
-      "scrutin": 10180,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 2 de Mme Legrain après l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10180"
-    },
-    {
-      "scrutin": 10179,
-      "date": "2026-11-30",
-      "titre_officiel": "l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10179"
-    },
-    {
-      "scrutin": 10178,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 5 de Mme Yadan à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10178"
-    },
-    {
-      "scrutin": 10177,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 1 de Mme Hamdane à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
-      "resultat": "L'Assemblée nationale n'a pas adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10177"
-    },
-    {
-      "scrutin": 10176,
-      "date": "2026-11-30",
-      "titre_officiel": "l'amendement n° 3 de Mme Yadan et l'amendement identique suivant à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
-      "resultat": "l'Assemblée nationale a adopté",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10176"
     }
   ]
 }
